@@ -9,11 +9,11 @@ Track your journey from **Python Fundamentals** to **Advanced Python & Data Stru
 | Metric | Count |
 | :--- | :--- |
 | **Completed Phases** | `5 / 6` |
-| **Completed Topics** | `112 / 142` |
-| **Pending Topics** | `30` |
-| **Python Examples Created (`.py`)** | `336` |
-| **Meaningful Commits Made (Course)** | `407` |
-| **Practice Questions Created/Completed** | `336` |
+| **Completed Topics** | `113 / 142` |
+| **Pending Topics** | `29` |
+| **Python Examples Created (`.py`)** | `339` |
+| **Meaningful Commits Made (Course)** | `412` |
+| **Practice Questions Created/Completed** | `339` |
 
 ---
 
@@ -171,11 +171,11 @@ Track your journey from **Python Fundamentals** to **Advanced Python & Data Stru
 - [x] 3. Priority Queue (`Phase_06_Data_Structures_and_Algorithms/I_Heaps/03_Priority_Queue/`)
 - [x] 4. Top K Problems (`Phase_06_Data_Structures_and_Algorithms/I_Heaps/04_Top_K_Problems/`)
 
-### J. Graphs (`3 / 8`)
+### J. Graphs (`4 / 8`)
 - [x] 1. Graph Representation (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/01_Graph_Representation/`)
 - [x] 2. BFS (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/02_BFS/`)
 - [x] 3. DFS (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/03_DFS/`)
-- [ ] 4. Cycle Detection (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/04_Cycle_Detection/`)
+- [x] 4. Cycle Detection (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/04_Cycle_Detection/`)
 - [ ] 5. Topological Sorting (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/05_Topological_Sorting/`)
 - [ ] 6. Shortest Path Algorithms (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/06_Shortest_Path_Algorithms/`)
 - [ ] 7. Dijkstra's Algorithm (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/07_Dijkstras_Algorithm/`)
