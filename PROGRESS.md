@@ -9,11 +9,11 @@ Track your journey from **Python Fundamentals** to **Advanced Python & Data Stru
 | Metric | Count |
 | :--- | :--- |
 | **Completed Phases** | `5 / 6` |
-| **Completed Topics** | `116 / 142` |
-| **Pending Topics** | `26` |
-| **Python Examples Created (`.py`)** | `348` |
-| **Meaningful Commits Made (Course)** | `427` |
-| **Practice Questions Created/Completed** | `348` |
+| **Completed Topics** | `117 / 142` |
+| **Pending Topics** | `25` |
+| **Python Examples Created (`.py`)** | `351` |
+| **Meaningful Commits Made (Course)** | `432` |
+| **Practice Questions Created/Completed** | `351` |
 
 ---
 
@@ -171,7 +171,7 @@ Track your journey from **Python Fundamentals** to **Advanced Python & Data Stru
 - [x] 3. Priority Queue (`Phase_06_Data_Structures_and_Algorithms/I_Heaps/03_Priority_Queue/`)
 - [x] 4. Top K Problems (`Phase_06_Data_Structures_and_Algorithms/I_Heaps/04_Top_K_Problems/`)
 
-### J. Graphs (`7 / 8`)
+### J. Graphs (`8 / 8` — COMPLETE)
 - [x] 1. Graph Representation (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/01_Graph_Representation/`)
 - [x] 2. BFS (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/02_BFS/`)
 - [x] 3. DFS (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/03_DFS/`)
@@ -179,7 +179,7 @@ Track your journey from **Python Fundamentals** to **Advanced Python & Data Stru
 - [x] 5. Topological Sorting (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/05_Topological_Sorting/`)
 - [x] 6. Shortest Path Algorithms (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/06_Shortest_Path_Algorithms/`)
 - [x] 7. Dijkstra's Algorithm (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/07_Dijkstras_Algorithm/`)
-- [ ] 8. Minimum Spanning Tree (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/08_Minimum_Spanning_Tree/`)
+- [x] 8. Minimum Spanning Tree (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/08_Minimum_Spanning_Tree/`)
 
 ### K. Recursion and Backtracking (`0 / 6`)
 - [ ] 1. Recursion Problems (`Phase_06_Data_Structures_and_Algorithms/K_Recursion_and_Backtracking/01_Recursion_Problems/`)
