@@ -9,11 +9,11 @@ Track your journey from **Python Fundamentals** to **Advanced Python & Data Stru
 | Metric | Count |
 | :--- | :--- |
 | **Completed Phases** | `5 / 6` |
-| **Completed Topics** | `117 / 142` |
-| **Pending Topics** | `25` |
-| **Python Examples Created (`.py`)** | `351` |
-| **Meaningful Commits Made (Course)** | `432` |
-| **Practice Questions Created/Completed** | `351` |
+| **Completed Topics** | `118 / 142` |
+| **Pending Topics** | `24` |
+| **Python Examples Created (`.py`)** | `354` |
+| **Meaningful Commits Made (Course)** | `437` |
+| **Practice Questions Created/Completed** | `354` |
 
 ---
 
@@ -181,8 +181,8 @@ Track your journey from **Python Fundamentals** to **Advanced Python & Data Stru
 - [x] 7. Dijkstra's Algorithm (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/07_Dijkstras_Algorithm/`)
 - [x] 8. Minimum Spanning Tree (`Phase_06_Data_Structures_and_Algorithms/J_Graphs/08_Minimum_Spanning_Tree/`)
 
-### K. Recursion and Backtracking (`0 / 6`)
-- [ ] 1. Recursion Problems (`Phase_06_Data_Structures_and_Algorithms/K_Recursion_and_Backtracking/01_Recursion_Problems/`)
+### K. Recursion and Backtracking (`1 / 6`)
+- [x] 1. Recursion Problems (`Phase_06_Data_Structures_and_Algorithms/K_Recursion_and_Backtracking/01_Recursion_Problems/`)
 - [ ] 2. Subsets (`Phase_06_Data_Structures_and_Algorithms/K_Recursion_and_Backtracking/02_Subsets/`)
 - [ ] 3. Permutations (`Phase_06_Data_Structures_and_Algorithms/K_Recursion_and_Backtracking/03_Permutations/`)
 - [ ] 4. Combinations (`Phase_06_Data_Structures_and_Algorithms/K_Recursion_and_Backtracking/04_Combinations/`)
